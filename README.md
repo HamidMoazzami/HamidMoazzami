@@ -66,7 +66,7 @@ Applied mathematician and machine learning researcher working at the intersectio
 ## 🎓 Education  
 ### PhD in Applied Mathematics  
 📍 McMaster University, Hamilton, Canada  
-📅 Sep. 2021 – Present  
+📅 Sep. 2021 – Oct. 2026  
 
 ### MSc in Maritime Civil Engineering  
 📍 University of Science and Technology, Tehran, Iran  
